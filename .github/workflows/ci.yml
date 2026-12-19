@@ -1,0 +1,100 @@
+name: Voice Activity Workbench CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: voice-workbench-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check . && ruff format --check . && python -m pytest -q
+      - name: Verify frozen evaluation evidence and model
+        run: |
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          from eval.benchmark import metrics
+          x=json.loads(Path('eval/results/librispeech-20261219.json').read_text())
+          assert x['real_utterances']==40 and x['distinct_readers']==20
+          for key, records in [('presence','presence_cases'),('separated_overlap','overlap_cases')]:
+              assert x[key]['cases']==len(x[records])
+              for model in ['neural','energy']:
+                  assert x[key][model]==metrics(x[records],model)
+          assert hashlib.sha256(Path('models/silero_vad_16k_op15.onnx').read_bytes()).hexdigest()=='7ed98ddbad84ccac4cd0aeb3099049280713df825c610a8ed34543318f1b2c49'
+          PY
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pip-audit==2.10.0
+      - run: pip-audit -r requirements.txt --progress-spinner off
+  docker-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t voice-workbench .
+      - name: Streamlit health under 512 MiB
+        run: |
+          docker run -d --name ui --memory 512m --cpus 1 -p 8501:8501 voice-workbench
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8501/_stcore/health; then break; fi
+            sleep 2
+          done
+          curl -fsS http://localhost:8501/_stcore/health
+          docker rm -f ui
+      - name: Local API neural inference under 512 MiB
+        run: |
+          docker run -d --name api --memory 512m --cpus 1 -p 127.0.0.1:8000:8000 voice-workbench uvicorn voiceworkbench.api:app --host 0.0.0.0 --port 8000
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8000/health; then break; fi
+            sleep 2
+          done
+          curl -fsS 'http://localhost:8000/api/v1/analysis?separated=true' -H 'Content-Type: audio/wav' -H 'X-Recording-Authorized: true' --data-binary @assets/synthetic-separated-demo.wav > /tmp/voice.json
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/voice.json'))
+          assert r['channels']==2 and {'Overlap','Silence','Channel A','Channel B'} <= {s['label'] for s in r['segments']}
+          assert 'waveform' not in r
+          PY
+          docker stats --no-stream api
+      - if: always()
+        run: docker rm -f ui api || true
+  browser-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt playwright==1.62.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Desktop and mobile sample, upload, inference, exports, reset
+        run: |
+          streamlit run app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true >/tmp/voice-ui.log 2>&1 &
+          PID=$!
+          trap 'kill "$PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8501/_stcore/health; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:8501/_stcore/health
+          python -m eval.mobile_smoke || { cat /tmp/voice-ui.log; exit 1; }

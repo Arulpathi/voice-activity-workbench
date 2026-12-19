@@ -1,0 +1,7 @@
+.venv/
+.model-build/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.streamlit/secrets.toml
+.evaluation-data/
