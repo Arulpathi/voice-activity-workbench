@@ -37,6 +37,7 @@ def test_viewport(page, url, width):
     submit.click()
     page.get_by_role("heading", name="Activity overview").wait_for(timeout=30000)
     expect(page.get_by_text("Overlap", exact=True).first).to_be_visible()
+    settled(page)
     sidebar_ready(page)
     page.get_by_text("Analyze a WAV file", exact=True).click()
     close_sidebar_on_mobile(page, width)
@@ -49,8 +50,11 @@ def test_viewport(page, url, width):
         "I am authorized to use this non-sensitive recording.", exact=True
     ).click()
     expect(page.locator("input[type=file]")).to_have_count(1, timeout=30000)
-    page.locator("input[type=file]").set_input_files(DEMO)
-    page.get_by_text(DEMO.name, exact=True).wait_for(timeout=30000)
+    settled(page)
+    page.locator("input[type=file]").set_input_files(
+        {"name": "sample.wav", "mimeType": "audio/wav", "buffer": DEMO.read_bytes()}
+    )
+    page.get_by_text("sample.wav", exact=True).wait_for(timeout=30000)
     expect(page.get_by_test_id("stFileChipIconSpinner")).to_have_count(0, timeout=30000)
     settled(page)
     # Default mixed stereo becomes mono; no false diarization claim.
@@ -116,7 +120,15 @@ def main():
             page = browser.new_page(
                 viewport={"width": w, "height": h}, accept_downloads=True
             )
-            print(w, h, test_viewport(page, args.url, w), flush=True)
+            try:
+                print(w, h, test_viewport(page, args.url, w), flush=True)
+            except Exception:
+                print(
+                    "Synthetic workflow DOM:",
+                    page.get_by_test_id("stMain").inner_text(),
+                    flush=True,
+                )
+                raise
             page.close()
         browser.close()
 
