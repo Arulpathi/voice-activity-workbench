@@ -45,9 +45,9 @@ def test_viewport(page, url, width):
             "checkbox", name="I am authorized to use this non-sensitive recording."
         )
     ).to_be_visible(timeout=30000)
-    page.get_by_role(
-        "checkbox", name="I am authorized to use this non-sensitive recording."
-    ).check()
+    page.get_by_text(
+        "I am authorized to use this non-sensitive recording.", exact=True
+    ).click()
     expect(page.locator("input[type=file]")).to_have_count(1, timeout=30000)
     page.locator("input[type=file]").set_input_files(DEMO)
     page.get_by_text(DEMO.name, exact=True).wait_for(timeout=30000)
@@ -58,9 +58,9 @@ def test_viewport(page, url, width):
     submit.click()
     page.get_by_role("heading", name="Activity overview").wait_for(timeout=30000)
     expect(page.get_by_text("Speech", exact=True).first).to_be_visible()
-    page.get_by_role(
-        "checkbox", name="One independently captured speech source per stereo channel"
-    ).check()
+    page.get_by_text(
+        "One independently captured speech source per stereo channel", exact=True
+    ).click()
     settled(page)
     expect(page.get_by_role("heading", name="Activity overview")).to_have_count(
         0, timeout=30000
