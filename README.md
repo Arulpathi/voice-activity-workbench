@@ -4,7 +4,7 @@ Independent applied audio ML portfolio project. Analyze speech activity in mono 
 
 ## Try it
 
-Public deployment is planned on Streamlit Community Cloud Free; the live link will be recorded after actual verification. No LLM account, third-party inference key, database, or paid API is needed.
+**[Launch Voice Activity Workbench](https://voice-activity-workbench.streamlit.app/)** — deployed on Streamlit Community Cloud Free and independently verified without signing in on 19 December 2026. No LLM account, third-party inference key, database, or paid API is needed.
 
 1. Select **Try an example** (an original computer-generated separated-track dialogue), **Analyze a WAV file**, or **Record microphone**.
 2. Before uploading/recording, confirm that the audio is authorized and non-sensitive. Ordinary stereo and microphone recordings are analyzed as mono. Enable independent-channel mode only when each channel truly contains a separate source.
@@ -98,3 +98,15 @@ python -m pytest -q
 ```
 
 GitHub Actions runs real ONNX tests, dependency audit, Docker health and local API inference under 512 MiB, and Playwright desktop/mobile sample, upload, mono and separated-channel analysis, actual download and reset. The public deploy uses only Streamlit UI, repository main, `app.py`, Python 3.12, no secrets. Local API stays private.
+
+
+## Public deployment acceptance — 19 December 2026
+
+Functional release: `77f96d8bcc5f6717be8249763891a7367a3dda03`; [main CI](https://github.com/Arulpathi/voice-activity-workbench/actions/runs/50469753422) passed four jobs. Live public Streamlit testing used only the repository's generated, non-sensitive 7.60525 s, 16 kHz, two-channel WAV (486,780 bytes).
+
+- Public startup and original sample: passed. Independent-channel result: silence 2.42125 s, Channel A only 1.856 s, Channel B only 2.080 s, overlap 1.248 s (3.232–4.480 s); observed model time 0.05994 s. Timeline, waveform and probabilities rendered.
+- Actual CSV (168 bytes) and JSON (851 bytes) downloads: passed. Parsed seven matching segment boundaries and labels; JSON contained model/scope/threshold metadata but no waveform or probability arrays. The exports contained no raw audio.
+- WAV upload: consent required and analysis disabled before upload; actual test file accepted. Default mono analysis produced 5.184 s speech and 2.42125 s silence, five segments, observed model time 0.049 s. Switching to independent-channel mode invalidated the previous result; reanalysis reproduced the seven original segments, observed model time 0.072 s.
+- Clear workspace returned to the example; reopening upload showed unchecked consent, no file and disabled analysis. Switching to microphone mode did not expose the recorder without consent. Physical microphone capture was not tested. UI reset does not establish secure deletion of temporary server data.
+
+These timings are single observed model runs on one short synthetic recording, not network latency or throughput guarantees. Actual concurrent public load, real-device microphone behavior and real mixed-audio overlap are outside this acceptance. No additional infrastructure or paid inference service was provisioned.
