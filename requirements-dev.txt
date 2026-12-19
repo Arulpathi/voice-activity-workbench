@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==8.4.2
+ruff==0.15.12
+httpx==0.28.1
+pip-audit==2.10.0

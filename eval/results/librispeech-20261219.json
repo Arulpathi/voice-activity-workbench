@@ -1,0 +1,3468 @@
+{
+  "source": {
+    "dataset": "openslr/librispeech_asr",
+    "revision": "71cacbfb7e2354c4226d01e70d77d5fca3d04ba1",
+    "split": "clean/test",
+    "license": "CC BY 4.0"
+  },
+  "real_utterances": 40,
+  "distinct_readers": 20,
+  "thresholds": {
+    "neural": 0.5,
+    "energy_dbfs": -35.0,
+    "min_activity_seconds": 0.2
+  },
+  "presence": {
+    "cases": 200,
+    "neural": {
+      "tp": 80,
+      "fp": 0,
+      "tn": 120,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "energy": {
+      "tp": 80,
+      "fp": 80,
+      "tn": 40,
+      "fn": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "accuracy": 0.6
+    }
+  },
+  "separated_overlap": {
+    "cases": 40,
+    "neural": {
+      "tp": 20,
+      "fp": 0,
+      "tn": 20,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "energy": {
+      "tp": 20,
+      "fp": 0,
+      "tn": 20,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "limits": "Small selected English read-speech sample; algorithmic clip-level references, synthetic negatives, noise and channel placements, not frame-annotated boundary or mixed-channel overlap accuracy.",
+  "manifest": [
+    {
+      "row_index": 0,
+      "id": "6930-75918-0000",
+      "speaker_id": 6930,
+      "file": "6930-75918-0000.flac",
+      "sha256": "9ce35224156f071ab58eb7feb8a5ceae600f6f9f353da2a6cbf797b6b1ac8a23",
+      "bytes": 74138
+    },
+    {
+      "row_index": 1,
+      "id": "6930-75918-0001",
+      "speaker_id": 6930,
+      "file": "6930-75918-0001.flac",
+      "sha256": "3dfad7eb0793eddd5040d04f1f2f3046ceeee39e0ec461794856a350e1bd728e",
+      "bytes": 287636
+    },
+    {
+      "row_index": 125,
+      "id": "1320-122612-0005",
+      "speaker_id": 1320,
+      "file": "1320-122612-0005.flac",
+      "sha256": "f2ae6c60e32d69c7afdafe54694fe4b52c0128d4c0b3021f9dc854c9e3611eb8",
+      "bytes": 122799
+    },
+    {
+      "row_index": 126,
+      "id": "1320-122612-0006",
+      "speaker_id": 1320,
+      "file": "1320-122612-0006.flac",
+      "sha256": "f5ce6e773df78fd026f5018e0b8c41566091876c562023760c01cbaaf18b4acb",
+      "bytes": 110222
+    },
+    {
+      "row_index": 250,
+      "id": "260-123288-0018",
+      "speaker_id": 260,
+      "file": "260-123288-0018.flac",
+      "sha256": "0ed15058018063a7fc8c7707fc24686919c0dfbfe8cc21276e5d121a4ff9f7d9",
+      "bytes": 68851
+    },
+    {
+      "row_index": 251,
+      "id": "260-123288-0019",
+      "speaker_id": 260,
+      "file": "260-123288-0019.flac",
+      "sha256": "f902396e7c6e4058d763a5effd5a150b601b3f44ca2f0da5ed5972d928e8fac4",
+      "bytes": 54946
+    },
+    {
+      "row_index": 375,
+      "id": "3575-170457-0006",
+      "speaker_id": 3575,
+      "file": "3575-170457-0006.flac",
+      "sha256": "04d7f6017cfba4ccd3ed68d04b4edeb62dff1152a49bfce3c82928a1c82a530a",
+      "bytes": 157743
+    },
+    {
+      "row_index": 376,
+      "id": "3575-170457-0007",
+      "speaker_id": 3575,
+      "file": "3575-170457-0007.flac",
+      "sha256": "3378ca17bcb30347cb56b9f371c9c2129e3386e0d36ee4b75d38133b0e3d6446",
+      "bytes": 140191
+    },
+    {
+      "row_index": 500,
+      "id": "2961-960-0003",
+      "speaker_id": 2961,
+      "file": "2961-960-0003.flac",
+      "sha256": "1c7709259d871c7a36fe1f994f6f1bce0a3424c6f009002eb3defcd3f1a97040",
+      "bytes": 332071
+    },
+    {
+      "row_index": 501,
+      "id": "2961-960-0004",
+      "speaker_id": 2961,
+      "file": "2961-960-0004.flac",
+      "sha256": "c815b1d8d37cd643047430c39f790067c75ee3adb93fdfbbe3da493f71d44615",
+      "bytes": 157949
+    },
+    {
+      "row_index": 625,
+      "id": "8230-279154-0008",
+      "speaker_id": 8230,
+      "file": "8230-279154-0008.flac",
+      "sha256": "dcc3f77c39c341e01c1f00d77ddbc559f8c35c17a5acf140f69ac0296e95b46f",
+      "bytes": 64125
+    },
+    {
+      "row_index": 626,
+      "id": "8230-279154-0009",
+      "speaker_id": 8230,
+      "file": "8230-279154-0009.flac",
+      "sha256": "ae5ae1d85f92c7ce1aada514b527b09a160b17d9151fcf4a9fafb55ae7696002",
+      "bytes": 291743
+    },
+    {
+      "row_index": 750,
+      "id": "1995-1826-0000",
+      "speaker_id": 1995,
+      "file": "1995-1826-0000.flac",
+      "sha256": "74596627a026feb72e3acba17ee9268f120ee25e9f4afb935bb2f3d3ba779e57",
+      "bytes": 172422
+    },
+    {
+      "row_index": 751,
+      "id": "1995-1826-0001",
+      "speaker_id": 1995,
+      "file": "1995-1826-0001.flac",
+      "sha256": "56d8ebeb4138c7cc33c7f468aec078a3d76694b8759b1e860d876288f475e8ee",
+      "bytes": 192556
+    },
+    {
+      "row_index": 875,
+      "id": "5142-36377-0005",
+      "speaker_id": 5142,
+      "file": "5142-36377-0005.flac",
+      "sha256": "8d87505e5f26ea39f96b63e3cff62f96b6848d08d55a7b75487528ad090c030e",
+      "bytes": 145921
+    },
+    {
+      "row_index": 876,
+      "id": "5142-36377-0006",
+      "speaker_id": 5142,
+      "file": "5142-36377-0006.flac",
+      "sha256": "3e5b8ea7cb7a43299cd1a99ffab3cba80247c67ac5ad033b987b385231df24a7",
+      "bytes": 98794
+    },
+    {
+      "row_index": 1000,
+      "id": "8455-210777-0028",
+      "speaker_id": 8455,
+      "file": "8455-210777-0028.flac",
+      "sha256": "61e1697bdc0de5142e0cd76c4a14ed38086b66b9a0ab7722bd1c02aa3cebd261",
+      "bytes": 142649
+    },
+    {
+      "row_index": 1001,
+      "id": "8455-210777-0029",
+      "speaker_id": 8455,
+      "file": "8455-210777-0029.flac",
+      "sha256": "289ad7e37196db91419a006a00b121b4ccb7eba5980b02be4941e174c3d201c4",
+      "bytes": 61765
+    },
+    {
+      "row_index": 1125,
+      "id": "2830-3979-0005",
+      "speaker_id": 2830,
+      "file": "2830-3979-0005.flac",
+      "sha256": "37266b77642482503e2c09f8d1a522c4232ba17b085c096f2dec3e4e3648ca31",
+      "bytes": 41825
+    },
+    {
+      "row_index": 1126,
+      "id": "2830-3979-0006",
+      "speaker_id": 2830,
+      "file": "2830-3979-0006.flac",
+      "sha256": "a69f3c0f765d8e4dbb4e13c8336d1154c2fb10d1e6b785aa5c71a0c86450711d",
+      "bytes": 88878
+    },
+    {
+      "row_index": 1250,
+      "id": "4077-13754-0009",
+      "speaker_id": 4077,
+      "file": "4077-13754-0009.flac",
+      "sha256": "0e6e5665923cc3f81f245a818398dadb80d6719dd182fdc2754b12cfffe05c33",
+      "bytes": 151131
+    },
+    {
+      "row_index": 1251,
+      "id": "4077-13754-0010",
+      "speaker_id": 4077,
+      "file": "4077-13754-0010.flac",
+      "sha256": "633509dfed5eb57ed1c7ee9c98627b506f4829f547c1e29bf9dd7930af3a91c2",
+      "bytes": 234158
+    },
+    {
+      "row_index": 1375,
+      "id": "908-31957-0023",
+      "speaker_id": 908,
+      "file": "908-31957-0023.flac",
+      "sha256": "b45b22c5ac68819ff28ffbbd23e33271fbb817505dad43770315e887338d49b1",
+      "bytes": 149386
+    },
+    {
+      "row_index": 1376,
+      "id": "908-31957-0024",
+      "speaker_id": 908,
+      "file": "908-31957-0024.flac",
+      "sha256": "1ee94bc4ffa40f351bf65c44b3736d027467cc2d2be956cd57ec6ec00f5a993a",
+      "bytes": 133266
+    },
+    {
+      "row_index": 1500,
+      "id": "4507-16021-0031",
+      "speaker_id": 4507,
+      "file": "4507-16021-0031.flac",
+      "sha256": "c76e682d374b296c709d2c1a9484e4c7176886cb6aab2cd99795d4d9925b7dfa",
+      "bytes": 268675
+    },
+    {
+      "row_index": 1501,
+      "id": "4507-16021-0032",
+      "speaker_id": 4507,
+      "file": "4507-16021-0032.flac",
+      "sha256": "cf872613e0d590501ff569c17e5f9d525920c4babeda14ac94577f60cfc54401",
+      "bytes": 504695
+    },
+    {
+      "row_index": 1625,
+      "id": "5105-28240-0001",
+      "speaker_id": 5105,
+      "file": "5105-28240-0001.flac",
+      "sha256": "ac96b17e39f15f3bfabb980a564ebb34e4c760494f1a9587020a1b4053120a15",
+      "bytes": 315327
+    },
+    {
+      "row_index": 1626,
+      "id": "5105-28240-0002",
+      "speaker_id": 5105,
+      "file": "5105-28240-0002.flac",
+      "sha256": "9332b581d9a28add3ac4c32a2cbedafa37b0e5fbbf6c429f7683919546860cdf",
+      "bytes": 85026
+    },
+    {
+      "row_index": 1750,
+      "id": "1089-134686-0017",
+      "speaker_id": 1089,
+      "file": "1089-134686-0017.flac",
+      "sha256": "4f268e938bf51a214ccad50e38bab32117b0a73708669999302a3d61a239a2d6",
+      "bytes": 152855
+    },
+    {
+      "row_index": 1751,
+      "id": "1089-134686-0018",
+      "speaker_id": 1089,
+      "file": "1089-134686-0018.flac",
+      "sha256": "b8a5a3b85bee6bb8464083ed10da866d2a23be38a602e79c5de7362bddf992d6",
+      "bytes": 264362
+    },
+    {
+      "row_index": 1875,
+      "id": "6829-68769-0017",
+      "speaker_id": 6829,
+      "file": "6829-68769-0017.flac",
+      "sha256": "3624499fe8472c977ef700724320aa6c9710351da45e38124df01110319f02e0",
+      "bytes": 75854
+    },
+    {
+      "row_index": 1876,
+      "id": "6829-68769-0018",
+      "speaker_id": 6829,
+      "file": "6829-68769-0018.flac",
+      "sha256": "7960f9a89478da29f4451383e244176593be4d5e2e379c0118a6b01b4afc65ef",
+      "bytes": 148382
+    },
+    {
+      "row_index": 2000,
+      "id": "1580-141083-0051",
+      "speaker_id": 1580,
+      "file": "1580-141083-0051.flac",
+      "sha256": "3f7d90044d1a1ec56c95e9f0ec7a5bd1f1914259b6441148ea2991a341950b77",
+      "bytes": 44591
+    },
+    {
+      "row_index": 2001,
+      "id": "1580-141083-0052",
+      "speaker_id": 1580,
+      "file": "1580-141083-0052.flac",
+      "sha256": "81a0fae54a90dc7dc4727c60c026aa0c556819444bce69207cd5fadfd8530191",
+      "bytes": 76115
+    },
+    {
+      "row_index": 2125,
+      "id": "4992-41797-0008",
+      "speaker_id": 4992,
+      "file": "4992-41797-0008.flac",
+      "sha256": "6987f2cff95e134b3a6505677fc2b2564f69bc9e6add78811e02ffd551677813",
+      "bytes": 146697
+    },
+    {
+      "row_index": 2126,
+      "id": "4992-41797-0009",
+      "speaker_id": 4992,
+      "file": "4992-41797-0009.flac",
+      "sha256": "fd25752fff6cb5c14db52a1a877582712f85ad52ddbd5c5667026e85427d8b95",
+      "bytes": 223117
+    },
+    {
+      "row_index": 2250,
+      "id": "61-70970-0008",
+      "speaker_id": 61,
+      "file": "61-70970-0008.flac",
+      "sha256": "3090c2f73b6980d220e505000fa72c27ac42235ac0f0aa9c9b254e4c918d4e0a",
+      "bytes": 46353
+    },
+    {
+      "row_index": 2251,
+      "id": "61-70970-0009",
+      "speaker_id": 61,
+      "file": "61-70970-0009.flac",
+      "sha256": "a60c3166d8e5117ce0c85abe67173cacb605a70e0754b9c46a2c74eea372c4b9",
+      "bytes": 75761
+    },
+    {
+      "row_index": 2375,
+      "id": "237-134500-0030",
+      "speaker_id": 237,
+      "file": "237-134500-0030.flac",
+      "sha256": "04fe1a233ecfa2768e4772427e85724114fda40adb39428c85507006de34a1fe",
+      "bytes": 58640
+    },
+    {
+      "row_index": 2376,
+      "id": "237-134500-0031",
+      "speaker_id": 237,
+      "file": "237-134500-0031.flac",
+      "sha256": "7456acb116b3a8c6d43c44ebf79a8f7b59f6ed546ffb63ce78a6dc58bb6d5abe",
+      "bytes": 203573
+    }
+  ],
+  "presence_cases": [
+    {
+      "source_id": "6930-75918-0000",
+      "speaker_id": 6930,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.784,
+      "energy_active_s": 1.696,
+      "duration_s": 3.505,
+      "inference_s": 0.082286
+    },
+    {
+      "source_id": "6930-75918-0000",
+      "speaker_id": 6930,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.848,
+      "energy_active_s": 1.824,
+      "duration_s": 3.505,
+      "inference_s": 0.00741
+    },
+    {
+      "source_id": "6930-75918-0000",
+      "speaker_id": 6930,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 3.505,
+      "inference_s": 0.008094
+    },
+    {
+      "source_id": "6930-75918-0000",
+      "speaker_id": 6930,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.505,
+      "duration_s": 3.505,
+      "inference_s": 0.012887
+    },
+    {
+      "source_id": "6930-75918-0000",
+      "speaker_id": 6930,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.505,
+      "duration_s": 3.505,
+      "inference_s": 0.009689
+    },
+    {
+      "source_id": "6930-75918-0001",
+      "speaker_id": 6930,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 13.568,
+      "energy_active_s": 8.768,
+      "duration_s": 14.225,
+      "inference_s": 0.029587
+    },
+    {
+      "source_id": "6930-75918-0001",
+      "speaker_id": 6930,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 13.12,
+      "energy_active_s": 9.728,
+      "duration_s": 14.225,
+      "inference_s": 0.028439
+    },
+    {
+      "source_id": "6930-75918-0001",
+      "speaker_id": 6930,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 14.225,
+      "inference_s": 0.029016
+    },
+    {
+      "source_id": "6930-75918-0001",
+      "speaker_id": 6930,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 14.225,
+      "duration_s": 14.225,
+      "inference_s": 0.028846
+    },
+    {
+      "source_id": "6930-75918-0001",
+      "speaker_id": 6930,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 14.225,
+      "duration_s": 14.225,
+      "inference_s": 0.028458
+    },
+    {
+      "source_id": "1320-122612-0005",
+      "speaker_id": 1320,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 5.344,
+      "energy_active_s": 4.448,
+      "duration_s": 5.915,
+      "inference_s": 0.012788
+    },
+    {
+      "source_id": "1320-122612-0005",
+      "speaker_id": 1320,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 5.248,
+      "energy_active_s": 5.915,
+      "duration_s": 5.915,
+      "inference_s": 0.011835
+    },
+    {
+      "source_id": "1320-122612-0005",
+      "speaker_id": 1320,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 5.915,
+      "inference_s": 0.012518
+    },
+    {
+      "source_id": "1320-122612-0005",
+      "speaker_id": 1320,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 5.915,
+      "duration_s": 5.915,
+      "inference_s": 0.011881
+    },
+    {
+      "source_id": "1320-122612-0005",
+      "speaker_id": 1320,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 5.915,
+      "duration_s": 5.915,
+      "inference_s": 0.012258
+    },
+    {
+      "source_id": "1320-122612-0006",
+      "speaker_id": 1320,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 4.416,
+      "energy_active_s": 3.648,
+      "duration_s": 4.845,
+      "inference_s": 0.009639
+    },
+    {
+      "source_id": "1320-122612-0006",
+      "speaker_id": 1320,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 4.32,
+      "energy_active_s": 4.845,
+      "duration_s": 4.845,
+      "inference_s": 0.009534
+    },
+    {
+      "source_id": "1320-122612-0006",
+      "speaker_id": 1320,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 4.845,
+      "inference_s": 0.009605
+    },
+    {
+      "source_id": "1320-122612-0006",
+      "speaker_id": 1320,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 4.845,
+      "duration_s": 4.845,
+      "inference_s": 0.009413
+    },
+    {
+      "source_id": "1320-122612-0006",
+      "speaker_id": 1320,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 4.845,
+      "duration_s": 4.845,
+      "inference_s": 0.009682
+    },
+    {
+      "source_id": "260-123288-0018",
+      "speaker_id": 260,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.88,
+      "energy_active_s": 2.144,
+      "duration_s": 3.245,
+      "inference_s": 0.008111
+    },
+    {
+      "source_id": "260-123288-0018",
+      "speaker_id": 260,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.816,
+      "energy_active_s": 3.232,
+      "duration_s": 3.245,
+      "inference_s": 0.006909
+    },
+    {
+      "source_id": "260-123288-0018",
+      "speaker_id": 260,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 3.245,
+      "inference_s": 0.006572
+    },
+    {
+      "source_id": "260-123288-0018",
+      "speaker_id": 260,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.245,
+      "duration_s": 3.245,
+      "inference_s": 0.007008
+    },
+    {
+      "source_id": "260-123288-0018",
+      "speaker_id": 260,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.245,
+      "duration_s": 3.245,
+      "inference_s": 0.006709
+    },
+    {
+      "source_id": "260-123288-0019",
+      "speaker_id": 260,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.208,
+      "energy_active_s": 1.888,
+      "duration_s": 2.955,
+      "inference_s": 0.006567
+    },
+    {
+      "source_id": "260-123288-0019",
+      "speaker_id": 260,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.208,
+      "energy_active_s": 2.912,
+      "duration_s": 2.955,
+      "inference_s": 0.005989
+    },
+    {
+      "source_id": "260-123288-0019",
+      "speaker_id": 260,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 2.955,
+      "inference_s": 0.005959
+    },
+    {
+      "source_id": "260-123288-0019",
+      "speaker_id": 260,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 2.955,
+      "duration_s": 2.955,
+      "inference_s": 0.006302
+    },
+    {
+      "source_id": "260-123288-0019",
+      "speaker_id": 260,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 2.955,
+      "duration_s": 2.955,
+      "inference_s": 0.006067
+    },
+    {
+      "source_id": "3575-170457-0006",
+      "speaker_id": 3575,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.912,
+      "energy_active_s": 5.536,
+      "duration_s": 8.3,
+      "inference_s": 0.018132
+    },
+    {
+      "source_id": "3575-170457-0006",
+      "speaker_id": 3575,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.88,
+      "energy_active_s": 6.464,
+      "duration_s": 8.3,
+      "inference_s": 0.016882
+    },
+    {
+      "source_id": "3575-170457-0006",
+      "speaker_id": 3575,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 8.3,
+      "inference_s": 0.017811
+    },
+    {
+      "source_id": "3575-170457-0006",
+      "speaker_id": 3575,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.3,
+      "duration_s": 8.3,
+      "inference_s": 0.017814
+    },
+    {
+      "source_id": "3575-170457-0006",
+      "speaker_id": 3575,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.3,
+      "duration_s": 8.3,
+      "inference_s": 0.019295
+    },
+    {
+      "source_id": "3575-170457-0007",
+      "speaker_id": 3575,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.016,
+      "energy_active_s": 4.48,
+      "duration_s": 7.775,
+      "inference_s": 0.016071
+    },
+    {
+      "source_id": "3575-170457-0007",
+      "speaker_id": 3575,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.048,
+      "energy_active_s": 7.039,
+      "duration_s": 7.775,
+      "inference_s": 0.015881
+    },
+    {
+      "source_id": "3575-170457-0007",
+      "speaker_id": 3575,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.775,
+      "inference_s": 0.015959
+    },
+    {
+      "source_id": "3575-170457-0007",
+      "speaker_id": 3575,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.775,
+      "duration_s": 7.775,
+      "inference_s": 0.015772
+    },
+    {
+      "source_id": "3575-170457-0007",
+      "speaker_id": 3575,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.775,
+      "duration_s": 7.775,
+      "inference_s": 0.015365
+    },
+    {
+      "source_id": "2961-960-0003",
+      "speaker_id": 2961,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 14.56,
+      "energy_active_s": 9.472,
+      "duration_s": 17.315,
+      "inference_s": 0.036436
+    },
+    {
+      "source_id": "2961-960-0003",
+      "speaker_id": 2961,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 14.496,
+      "energy_active_s": 12.704,
+      "duration_s": 17.315,
+      "inference_s": 0.036264
+    },
+    {
+      "source_id": "2961-960-0003",
+      "speaker_id": 2961,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 17.315,
+      "inference_s": 0.038581
+    },
+    {
+      "source_id": "2961-960-0003",
+      "speaker_id": 2961,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 17.312,
+      "duration_s": 17.315,
+      "inference_s": 0.036265
+    },
+    {
+      "source_id": "2961-960-0003",
+      "speaker_id": 2961,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 17.312,
+      "duration_s": 17.315,
+      "inference_s": 0.036001
+    },
+    {
+      "source_id": "2961-960-0004",
+      "speaker_id": 2961,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.976,
+      "energy_active_s": 3.584,
+      "duration_s": 8.22,
+      "inference_s": 0.01752
+    },
+    {
+      "source_id": "2961-960-0004",
+      "speaker_id": 2961,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.56,
+      "energy_active_s": 4.8,
+      "duration_s": 8.22,
+      "inference_s": 0.016901
+    },
+    {
+      "source_id": "2961-960-0004",
+      "speaker_id": 2961,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 8.22,
+      "inference_s": 0.017571
+    },
+    {
+      "source_id": "2961-960-0004",
+      "speaker_id": 2961,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.22,
+      "duration_s": 8.22,
+      "inference_s": 0.017187
+    },
+    {
+      "source_id": "2961-960-0004",
+      "speaker_id": 2961,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.22,
+      "duration_s": 8.22,
+      "inference_s": 0.016744
+    },
+    {
+      "source_id": "8230-279154-0008",
+      "speaker_id": 8230,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.72,
+      "energy_active_s": 1.632,
+      "duration_s": 3.62,
+      "inference_s": 0.008067
+    },
+    {
+      "source_id": "8230-279154-0008",
+      "speaker_id": 8230,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.752,
+      "energy_active_s": 2.336,
+      "duration_s": 3.62,
+      "inference_s": 0.007789
+    },
+    {
+      "source_id": "8230-279154-0008",
+      "speaker_id": 8230,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 3.62,
+      "inference_s": 0.007573
+    },
+    {
+      "source_id": "8230-279154-0008",
+      "speaker_id": 8230,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.616,
+      "duration_s": 3.62,
+      "inference_s": 0.00738
+    },
+    {
+      "source_id": "8230-279154-0008",
+      "speaker_id": 8230,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.62,
+      "duration_s": 3.62,
+      "inference_s": 0.007414
+    },
+    {
+      "source_id": "8230-279154-0009",
+      "speaker_id": 8230,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 15.36,
+      "energy_active_s": 10.112,
+      "duration_s": 16.91,
+      "inference_s": 0.035687
+    },
+    {
+      "source_id": "8230-279154-0009",
+      "speaker_id": 8230,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 15.328,
+      "energy_active_s": 14.08,
+      "duration_s": 16.91,
+      "inference_s": 0.034716
+    },
+    {
+      "source_id": "8230-279154-0009",
+      "speaker_id": 8230,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 16.91,
+      "inference_s": 0.033711
+    },
+    {
+      "source_id": "8230-279154-0009",
+      "speaker_id": 8230,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 16.91,
+      "duration_s": 16.91,
+      "inference_s": 0.034012
+    },
+    {
+      "source_id": "8230-279154-0009",
+      "speaker_id": 8230,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 16.91,
+      "duration_s": 16.91,
+      "inference_s": 0.033917
+    },
+    {
+      "source_id": "1995-1826-0000",
+      "speaker_id": 1995,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 8.512,
+      "energy_active_s": 7.424,
+      "duration_s": 9.485,
+      "inference_s": 0.020832
+    },
+    {
+      "source_id": "1995-1826-0000",
+      "speaker_id": 1995,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 8.704,
+      "energy_active_s": 9.472,
+      "duration_s": 9.485,
+      "inference_s": 0.024051
+    },
+    {
+      "source_id": "1995-1826-0000",
+      "speaker_id": 1995,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 9.485,
+      "inference_s": 0.019205
+    },
+    {
+      "source_id": "1995-1826-0000",
+      "speaker_id": 1995,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 9.485,
+      "duration_s": 9.485,
+      "inference_s": 0.019454
+    },
+    {
+      "source_id": "1995-1826-0000",
+      "speaker_id": 1995,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 9.485,
+      "duration_s": 9.485,
+      "inference_s": 0.021533
+    },
+    {
+      "source_id": "1995-1826-0001",
+      "speaker_id": 1995,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 8.864,
+      "energy_active_s": 7.2,
+      "duration_s": 10.17,
+      "inference_s": 0.024256
+    },
+    {
+      "source_id": "1995-1826-0001",
+      "speaker_id": 1995,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 8.928,
+      "energy_active_s": 10.17,
+      "duration_s": 10.17,
+      "inference_s": 0.021112
+    },
+    {
+      "source_id": "1995-1826-0001",
+      "speaker_id": 1995,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 10.17,
+      "inference_s": 0.020099
+    },
+    {
+      "source_id": "1995-1826-0001",
+      "speaker_id": 1995,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 10.17,
+      "duration_s": 10.17,
+      "inference_s": 0.021767
+    },
+    {
+      "source_id": "1995-1826-0001",
+      "speaker_id": 1995,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 10.17,
+      "duration_s": 10.17,
+      "inference_s": 0.021021
+    },
+    {
+      "source_id": "5142-36377-0005",
+      "speaker_id": 5142,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.72,
+      "energy_active_s": 5.472,
+      "duration_s": 7.085,
+      "inference_s": 0.015336
+    },
+    {
+      "source_id": "5142-36377-0005",
+      "speaker_id": 5142,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.765,
+      "energy_active_s": 6.752,
+      "duration_s": 7.085,
+      "inference_s": 0.015446
+    },
+    {
+      "source_id": "5142-36377-0005",
+      "speaker_id": 5142,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.085,
+      "inference_s": 0.014902
+    },
+    {
+      "source_id": "5142-36377-0005",
+      "speaker_id": 5142,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.085,
+      "duration_s": 7.085,
+      "inference_s": 0.015266
+    },
+    {
+      "source_id": "5142-36377-0005",
+      "speaker_id": 5142,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.085,
+      "duration_s": 7.085,
+      "inference_s": 0.014858
+    },
+    {
+      "source_id": "5142-36377-0006",
+      "speaker_id": 5142,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 4.352,
+      "energy_active_s": 3.456,
+      "duration_s": 4.635,
+      "inference_s": 0.009726
+    },
+    {
+      "source_id": "5142-36377-0006",
+      "speaker_id": 5142,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 4.352,
+      "energy_active_s": 4.635,
+      "duration_s": 4.635,
+      "inference_s": 0.009666
+    },
+    {
+      "source_id": "5142-36377-0006",
+      "speaker_id": 5142,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 4.635,
+      "inference_s": 0.009367
+    },
+    {
+      "source_id": "5142-36377-0006",
+      "speaker_id": 5142,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 4.635,
+      "duration_s": 4.635,
+      "inference_s": 0.008904
+    },
+    {
+      "source_id": "5142-36377-0006",
+      "speaker_id": 5142,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 4.635,
+      "duration_s": 4.635,
+      "inference_s": 0.00961
+    },
+    {
+      "source_id": "8455-210777-0028",
+      "speaker_id": 8455,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 5.568,
+      "energy_active_s": 4.64,
+      "duration_s": 7.735,
+      "inference_s": 0.016492
+    },
+    {
+      "source_id": "8455-210777-0028",
+      "speaker_id": 8455,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 5.472,
+      "energy_active_s": 7.735,
+      "duration_s": 7.735,
+      "inference_s": 0.019787
+    },
+    {
+      "source_id": "8455-210777-0028",
+      "speaker_id": 8455,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.735,
+      "inference_s": 0.018204
+    },
+    {
+      "source_id": "8455-210777-0028",
+      "speaker_id": 8455,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.735,
+      "duration_s": 7.735,
+      "inference_s": 0.021071
+    },
+    {
+      "source_id": "8455-210777-0028",
+      "speaker_id": 8455,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.735,
+      "duration_s": 7.735,
+      "inference_s": 0.01906
+    },
+    {
+      "source_id": "8455-210777-0029",
+      "speaker_id": 8455,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.856,
+      "energy_active_s": 1.536,
+      "duration_s": 3.085,
+      "inference_s": 0.006718
+    },
+    {
+      "source_id": "8455-210777-0029",
+      "speaker_id": 8455,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.824,
+      "energy_active_s": 3.085,
+      "duration_s": 3.085,
+      "inference_s": 0.006404
+    },
+    {
+      "source_id": "8455-210777-0029",
+      "speaker_id": 8455,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 3.085,
+      "inference_s": 0.009482
+    },
+    {
+      "source_id": "8455-210777-0029",
+      "speaker_id": 8455,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.085,
+      "duration_s": 3.085,
+      "inference_s": 0.006738
+    },
+    {
+      "source_id": "8455-210777-0029",
+      "speaker_id": 8455,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.085,
+      "duration_s": 3.085,
+      "inference_s": 0.00635
+    },
+    {
+      "source_id": "2830-3979-0005",
+      "speaker_id": 2830,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.344,
+      "energy_active_s": 1.056,
+      "duration_s": 2.105,
+      "inference_s": 0.004717
+    },
+    {
+      "source_id": "2830-3979-0005",
+      "speaker_id": 2830,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.152,
+      "energy_active_s": 2.105,
+      "duration_s": 2.105,
+      "inference_s": 0.004307
+    },
+    {
+      "source_id": "2830-3979-0005",
+      "speaker_id": 2830,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 2.105,
+      "inference_s": 0.004256
+    },
+    {
+      "source_id": "2830-3979-0005",
+      "speaker_id": 2830,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 2.105,
+      "duration_s": 2.105,
+      "inference_s": 0.004115
+    },
+    {
+      "source_id": "2830-3979-0005",
+      "speaker_id": 2830,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 2.105,
+      "duration_s": 2.105,
+      "inference_s": 0.004157
+    },
+    {
+      "source_id": "2830-3979-0006",
+      "speaker_id": 2830,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 3.616,
+      "energy_active_s": 3.072,
+      "duration_s": 4.55,
+      "inference_s": 0.009764
+    },
+    {
+      "source_id": "2830-3979-0006",
+      "speaker_id": 2830,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 3.584,
+      "energy_active_s": 4.544,
+      "duration_s": 4.55,
+      "inference_s": 0.009288
+    },
+    {
+      "source_id": "2830-3979-0006",
+      "speaker_id": 2830,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 4.55,
+      "inference_s": 0.009244
+    },
+    {
+      "source_id": "2830-3979-0006",
+      "speaker_id": 2830,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 4.55,
+      "duration_s": 4.55,
+      "inference_s": 0.008944
+    },
+    {
+      "source_id": "2830-3979-0006",
+      "speaker_id": 2830,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 4.55,
+      "duration_s": 4.55,
+      "inference_s": 0.008907
+    },
+    {
+      "source_id": "4077-13754-0009",
+      "speaker_id": 4077,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.048,
+      "energy_active_s": 4.384,
+      "duration_s": 7.65,
+      "inference_s": 0.015838
+    },
+    {
+      "source_id": "4077-13754-0009",
+      "speaker_id": 4077,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.08,
+      "energy_active_s": 5.12,
+      "duration_s": 7.65,
+      "inference_s": 0.016014
+    },
+    {
+      "source_id": "4077-13754-0009",
+      "speaker_id": 4077,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.65,
+      "inference_s": 0.015035
+    },
+    {
+      "source_id": "4077-13754-0009",
+      "speaker_id": 4077,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.648,
+      "duration_s": 7.65,
+      "inference_s": 0.015639
+    },
+    {
+      "source_id": "4077-13754-0009",
+      "speaker_id": 4077,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.648,
+      "duration_s": 7.65,
+      "inference_s": 0.015085
+    },
+    {
+      "source_id": "4077-13754-0010",
+      "speaker_id": 4077,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 10.112,
+      "energy_active_s": 7.072,
+      "duration_s": 11.955,
+      "inference_s": 0.036186
+    },
+    {
+      "source_id": "4077-13754-0010",
+      "speaker_id": 4077,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 10.208,
+      "energy_active_s": 8.064,
+      "duration_s": 11.955,
+      "inference_s": 0.02527
+    },
+    {
+      "source_id": "4077-13754-0010",
+      "speaker_id": 4077,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 11.955,
+      "inference_s": 0.024615
+    },
+    {
+      "source_id": "4077-13754-0010",
+      "speaker_id": 4077,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 11.955,
+      "duration_s": 11.955,
+      "inference_s": 0.026287
+    },
+    {
+      "source_id": "4077-13754-0010",
+      "speaker_id": 4077,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 11.955,
+      "duration_s": 11.955,
+      "inference_s": 0.024416
+    },
+    {
+      "source_id": "908-31957-0023",
+      "speaker_id": 908,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 5.792,
+      "energy_active_s": 3.84,
+      "duration_s": 8.515,
+      "inference_s": 0.018868
+    },
+    {
+      "source_id": "908-31957-0023",
+      "speaker_id": 908,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 5.408,
+      "energy_active_s": 8.448,
+      "duration_s": 8.515,
+      "inference_s": 0.018044
+    },
+    {
+      "source_id": "908-31957-0023",
+      "speaker_id": 908,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 8.515,
+      "inference_s": 0.018606
+    },
+    {
+      "source_id": "908-31957-0023",
+      "speaker_id": 908,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.515,
+      "duration_s": 8.515,
+      "inference_s": 0.017995
+    },
+    {
+      "source_id": "908-31957-0023",
+      "speaker_id": 908,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.515,
+      "duration_s": 8.515,
+      "inference_s": 0.017745
+    },
+    {
+      "source_id": "908-31957-0024",
+      "speaker_id": 908,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 5.504,
+      "energy_active_s": 3.616,
+      "duration_s": 7.54,
+      "inference_s": 0.016272
+    },
+    {
+      "source_id": "908-31957-0024",
+      "speaker_id": 908,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 5.12,
+      "energy_active_s": 5.344,
+      "duration_s": 7.54,
+      "inference_s": 0.018203
+    },
+    {
+      "source_id": "908-31957-0024",
+      "speaker_id": 908,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.54,
+      "inference_s": 0.015964
+    },
+    {
+      "source_id": "908-31957-0024",
+      "speaker_id": 908,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.54,
+      "duration_s": 7.54,
+      "inference_s": 0.015604
+    },
+    {
+      "source_id": "908-31957-0024",
+      "speaker_id": 908,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.54,
+      "duration_s": 7.54,
+      "inference_s": 0.015313
+    },
+    {
+      "source_id": "4507-16021-0031",
+      "speaker_id": 4507,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 12.48,
+      "energy_active_s": 8.384,
+      "duration_s": 14.31,
+      "inference_s": 0.030012
+    },
+    {
+      "source_id": "4507-16021-0031",
+      "speaker_id": 4507,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 12.192,
+      "energy_active_s": 9.792,
+      "duration_s": 14.31,
+      "inference_s": 0.031076
+    },
+    {
+      "source_id": "4507-16021-0031",
+      "speaker_id": 4507,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 14.31,
+      "inference_s": 0.030551
+    },
+    {
+      "source_id": "4507-16021-0031",
+      "speaker_id": 4507,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 14.31,
+      "duration_s": 14.31,
+      "inference_s": 0.031218
+    },
+    {
+      "source_id": "4507-16021-0031",
+      "speaker_id": 4507,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 14.31,
+      "duration_s": 14.31,
+      "inference_s": 0.031845
+    },
+    {
+      "source_id": "4507-16021-0032",
+      "speaker_id": 4507,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 23.872,
+      "energy_active_s": 15.84,
+      "duration_s": 28.09,
+      "inference_s": 0.059901
+    },
+    {
+      "source_id": "4507-16021-0032",
+      "speaker_id": 4507,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 23.168,
+      "energy_active_s": 20.256,
+      "duration_s": 28.09,
+      "inference_s": 0.057603
+    },
+    {
+      "source_id": "4507-16021-0032",
+      "speaker_id": 4507,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 28.09,
+      "inference_s": 0.06041
+    },
+    {
+      "source_id": "4507-16021-0032",
+      "speaker_id": 4507,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 28.09,
+      "duration_s": 28.09,
+      "inference_s": 0.05783
+    },
+    {
+      "source_id": "4507-16021-0032",
+      "speaker_id": 4507,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 28.09,
+      "duration_s": 28.09,
+      "inference_s": 0.062728
+    },
+    {
+      "source_id": "5105-28240-0001",
+      "speaker_id": 5105,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 13.568,
+      "energy_active_s": 10.944,
+      "duration_s": 16.065,
+      "inference_s": 0.034105
+    },
+    {
+      "source_id": "5105-28240-0001",
+      "speaker_id": 5105,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 13.696,
+      "energy_active_s": 13.664,
+      "duration_s": 16.065,
+      "inference_s": 0.032905
+    },
+    {
+      "source_id": "5105-28240-0001",
+      "speaker_id": 5105,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 16.065,
+      "inference_s": 0.032674
+    },
+    {
+      "source_id": "5105-28240-0001",
+      "speaker_id": 5105,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 16.064,
+      "duration_s": 16.065,
+      "inference_s": 0.033776
+    },
+    {
+      "source_id": "5105-28240-0001",
+      "speaker_id": 5105,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 16.064,
+      "duration_s": 16.065,
+      "inference_s": 0.035394
+    },
+    {
+      "source_id": "5105-28240-0002",
+      "speaker_id": 5105,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 3.424,
+      "energy_active_s": 2.56,
+      "duration_s": 4.01,
+      "inference_s": 0.008391
+    },
+    {
+      "source_id": "5105-28240-0002",
+      "speaker_id": 5105,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 3.488,
+      "energy_active_s": 3.168,
+      "duration_s": 4.01,
+      "inference_s": 0.00818
+    },
+    {
+      "source_id": "5105-28240-0002",
+      "speaker_id": 5105,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 4.01,
+      "inference_s": 0.008141
+    },
+    {
+      "source_id": "5105-28240-0002",
+      "speaker_id": 5105,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 4.01,
+      "duration_s": 4.01,
+      "inference_s": 0.008141
+    },
+    {
+      "source_id": "5105-28240-0002",
+      "speaker_id": 5105,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 4.01,
+      "duration_s": 4.01,
+      "inference_s": 0.008079
+    },
+    {
+      "source_id": "1089-134686-0017",
+      "speaker_id": 1089,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 7.488,
+      "energy_active_s": 4.8,
+      "duration_s": 8.87,
+      "inference_s": 0.018979
+    },
+    {
+      "source_id": "1089-134686-0017",
+      "speaker_id": 1089,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 7.488,
+      "energy_active_s": 5.824,
+      "duration_s": 8.87,
+      "inference_s": 0.018918
+    },
+    {
+      "source_id": "1089-134686-0017",
+      "speaker_id": 1089,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 8.87,
+      "inference_s": 0.022384
+    },
+    {
+      "source_id": "1089-134686-0017",
+      "speaker_id": 1089,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.864,
+      "duration_s": 8.87,
+      "inference_s": 0.019789
+    },
+    {
+      "source_id": "1089-134686-0017",
+      "speaker_id": 1089,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.87,
+      "duration_s": 8.87,
+      "inference_s": 0.018175
+    },
+    {
+      "source_id": "1089-134686-0018",
+      "speaker_id": 1089,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 14.336,
+      "energy_active_s": 8.768,
+      "duration_s": 15.72,
+      "inference_s": 0.032682
+    },
+    {
+      "source_id": "1089-134686-0018",
+      "speaker_id": 1089,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 13.92,
+      "energy_active_s": 10.208,
+      "duration_s": 15.72,
+      "inference_s": 0.032443
+    },
+    {
+      "source_id": "1089-134686-0018",
+      "speaker_id": 1089,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 15.72,
+      "inference_s": 0.031256
+    },
+    {
+      "source_id": "1089-134686-0018",
+      "speaker_id": 1089,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 15.72,
+      "duration_s": 15.72,
+      "inference_s": 0.031449
+    },
+    {
+      "source_id": "1089-134686-0018",
+      "speaker_id": 1089,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 15.72,
+      "duration_s": 15.72,
+      "inference_s": 0.031439
+    },
+    {
+      "source_id": "6829-68769-0017",
+      "speaker_id": 6829,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 3.168,
+      "energy_active_s": 2.496,
+      "duration_s": 3.545,
+      "inference_s": 0.007385
+    },
+    {
+      "source_id": "6829-68769-0017",
+      "speaker_id": 6829,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 3.225,
+      "energy_active_s": 3.545,
+      "duration_s": 3.545,
+      "inference_s": 0.007071
+    },
+    {
+      "source_id": "6829-68769-0017",
+      "speaker_id": 6829,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 3.545,
+      "inference_s": 0.007058
+    },
+    {
+      "source_id": "6829-68769-0017",
+      "speaker_id": 6829,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.545,
+      "duration_s": 3.545,
+      "inference_s": 0.007072
+    },
+    {
+      "source_id": "6829-68769-0017",
+      "speaker_id": 6829,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.545,
+      "duration_s": 3.545,
+      "inference_s": 0.007422
+    },
+    {
+      "source_id": "6829-68769-0018",
+      "speaker_id": 6829,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.368,
+      "energy_active_s": 4.288,
+      "duration_s": 7.11,
+      "inference_s": 0.014513
+    },
+    {
+      "source_id": "6829-68769-0018",
+      "speaker_id": 6829,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 6.048,
+      "energy_active_s": 7.072,
+      "duration_s": 7.11,
+      "inference_s": 0.013823
+    },
+    {
+      "source_id": "6829-68769-0018",
+      "speaker_id": 6829,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.11,
+      "inference_s": 0.014316
+    },
+    {
+      "source_id": "6829-68769-0018",
+      "speaker_id": 6829,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.11,
+      "duration_s": 7.11,
+      "inference_s": 0.014852
+    },
+    {
+      "source_id": "6829-68769-0018",
+      "speaker_id": 6829,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 7.11,
+      "duration_s": 7.11,
+      "inference_s": 0.014575
+    },
+    {
+      "source_id": "1580-141083-0051",
+      "speaker_id": 1580,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.472,
+      "energy_active_s": 1.088,
+      "duration_s": 1.98,
+      "inference_s": 0.004679
+    },
+    {
+      "source_id": "1580-141083-0051",
+      "speaker_id": 1580,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.28,
+      "energy_active_s": 1.216,
+      "duration_s": 1.98,
+      "inference_s": 0.004067
+    },
+    {
+      "source_id": "1580-141083-0051",
+      "speaker_id": 1580,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 1.98,
+      "inference_s": 0.004315
+    },
+    {
+      "source_id": "1580-141083-0051",
+      "speaker_id": 1580,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 1.98,
+      "duration_s": 1.98,
+      "inference_s": 0.005292
+    },
+    {
+      "source_id": "1580-141083-0051",
+      "speaker_id": 1580,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 1.98,
+      "duration_s": 1.98,
+      "inference_s": 0.004002
+    },
+    {
+      "source_id": "1580-141083-0052",
+      "speaker_id": 1580,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 3.098,
+      "energy_active_s": 2.336,
+      "duration_s": 3.45,
+      "inference_s": 0.00827
+    },
+    {
+      "source_id": "1580-141083-0052",
+      "speaker_id": 1580,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 3.008,
+      "energy_active_s": 2.624,
+      "duration_s": 3.45,
+      "inference_s": 0.007626
+    },
+    {
+      "source_id": "1580-141083-0052",
+      "speaker_id": 1580,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 3.45,
+      "inference_s": 0.006938
+    },
+    {
+      "source_id": "1580-141083-0052",
+      "speaker_id": 1580,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.45,
+      "duration_s": 3.45,
+      "inference_s": 0.006942
+    },
+    {
+      "source_id": "1580-141083-0052",
+      "speaker_id": 1580,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.45,
+      "duration_s": 3.45,
+      "inference_s": 0.006858
+    },
+    {
+      "source_id": "4992-41797-0008",
+      "speaker_id": 4992,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 7.648,
+      "energy_active_s": 4.832,
+      "duration_s": 8.965,
+      "inference_s": 0.020553
+    },
+    {
+      "source_id": "4992-41797-0008",
+      "speaker_id": 4992,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 7.552,
+      "energy_active_s": 5.504,
+      "duration_s": 8.965,
+      "inference_s": 0.017678
+    },
+    {
+      "source_id": "4992-41797-0008",
+      "speaker_id": 4992,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 8.965,
+      "inference_s": 0.017722
+    },
+    {
+      "source_id": "4992-41797-0008",
+      "speaker_id": 4992,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.965,
+      "duration_s": 8.965,
+      "inference_s": 0.017724
+    },
+    {
+      "source_id": "4992-41797-0008",
+      "speaker_id": 4992,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 8.96,
+      "duration_s": 8.965,
+      "inference_s": 0.017457
+    },
+    {
+      "source_id": "4992-41797-0009",
+      "speaker_id": 4992,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 11.264,
+      "energy_active_s": 7.424,
+      "duration_s": 13.195,
+      "inference_s": 0.028022
+    },
+    {
+      "source_id": "4992-41797-0009",
+      "speaker_id": 4992,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 10.912,
+      "energy_active_s": 8.416,
+      "duration_s": 13.195,
+      "inference_s": 0.026482
+    },
+    {
+      "source_id": "4992-41797-0009",
+      "speaker_id": 4992,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 13.195,
+      "inference_s": 0.026491
+    },
+    {
+      "source_id": "4992-41797-0009",
+      "speaker_id": 4992,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 13.195,
+      "duration_s": 13.195,
+      "inference_s": 0.028143
+    },
+    {
+      "source_id": "4992-41797-0009",
+      "speaker_id": 4992,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 13.195,
+      "duration_s": 13.195,
+      "inference_s": 0.027054
+    },
+    {
+      "source_id": "61-70970-0008",
+      "speaker_id": 61,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.568,
+      "energy_active_s": 1.312,
+      "duration_s": 2.15,
+      "inference_s": 0.004712
+    },
+    {
+      "source_id": "61-70970-0008",
+      "speaker_id": 61,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.536,
+      "energy_active_s": 2.144,
+      "duration_s": 2.15,
+      "inference_s": 0.004281
+    },
+    {
+      "source_id": "61-70970-0008",
+      "speaker_id": 61,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 2.15,
+      "inference_s": 0.004243
+    },
+    {
+      "source_id": "61-70970-0008",
+      "speaker_id": 61,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 2.15,
+      "duration_s": 2.15,
+      "inference_s": 0.004473
+    },
+    {
+      "source_id": "61-70970-0008",
+      "speaker_id": 61,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 2.15,
+      "duration_s": 2.15,
+      "inference_s": 0.004397
+    },
+    {
+      "source_id": "61-70970-0009",
+      "speaker_id": 61,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.976,
+      "energy_active_s": 2.336,
+      "duration_s": 3.405,
+      "inference_s": 0.007321
+    },
+    {
+      "source_id": "61-70970-0009",
+      "speaker_id": 61,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.816,
+      "energy_active_s": 3.36,
+      "duration_s": 3.405,
+      "inference_s": 0.007074
+    },
+    {
+      "source_id": "61-70970-0009",
+      "speaker_id": 61,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 3.405,
+      "inference_s": 0.006753
+    },
+    {
+      "source_id": "61-70970-0009",
+      "speaker_id": 61,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.405,
+      "duration_s": 3.405,
+      "inference_s": 0.006756
+    },
+    {
+      "source_id": "61-70970-0009",
+      "speaker_id": 61,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 3.405,
+      "duration_s": 3.405,
+      "inference_s": 0.007138
+    },
+    {
+      "source_id": "237-134500-0030",
+      "speaker_id": 237,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.08,
+      "energy_active_s": 1.696,
+      "duration_s": 2.78,
+      "inference_s": 0.006291
+    },
+    {
+      "source_id": "237-134500-0030",
+      "speaker_id": 237,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.048,
+      "energy_active_s": 2.78,
+      "duration_s": 2.78,
+      "inference_s": 0.005906
+    },
+    {
+      "source_id": "237-134500-0030",
+      "speaker_id": 237,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 2.78,
+      "inference_s": 0.005874
+    },
+    {
+      "source_id": "237-134500-0030",
+      "speaker_id": 237,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 2.78,
+      "duration_s": 2.78,
+      "inference_s": 0.005572
+    },
+    {
+      "source_id": "237-134500-0030",
+      "speaker_id": 237,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 2.78,
+      "duration_s": 2.78,
+      "inference_s": 0.005539
+    },
+    {
+      "source_id": "237-134500-0031",
+      "speaker_id": 237,
+      "case": "clean_human",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 8.96,
+      "energy_active_s": 6.88,
+      "duration_s": 10.61,
+      "inference_s": 0.022612
+    },
+    {
+      "source_id": "237-134500-0031",
+      "speaker_id": 237,
+      "case": "human_10db_noise",
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 8.928,
+      "energy_active_s": 10.61,
+      "duration_s": 10.61,
+      "inference_s": 0.021161
+    },
+    {
+      "source_id": "237-134500-0031",
+      "speaker_id": 237,
+      "case": "digital_silence",
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 10.61,
+      "inference_s": 0.020988
+    },
+    {
+      "source_id": "237-134500-0031",
+      "speaker_id": 237,
+      "case": "white_noise_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 10.61,
+      "duration_s": 10.61,
+      "inference_s": 0.022357
+    },
+    {
+      "source_id": "237-134500-0031",
+      "speaker_id": 237,
+      "case": "tone_matched_rms",
+      "reference": false,
+      "neural": false,
+      "energy": true,
+      "neural_active_s": 0.0,
+      "energy_active_s": 10.61,
+      "duration_s": 10.61,
+      "inference_s": 0.021592
+    }
+  ],
+  "overlap_cases": [
+    {
+      "source_ids": [
+        "6930-75918-0000",
+        "1320-122612-0005"
+      ],
+      "speaker_ids": [
+        6930,
+        1320
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.023665
+    },
+    {
+      "source_ids": [
+        "6930-75918-0000",
+        "1320-122612-0005"
+      ],
+      "speaker_ids": [
+        6930,
+        1320
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.304,
+      "energy_active_s": 1.152,
+      "duration_s": 4.5,
+      "inference_s": 0.013234
+    },
+    {
+      "source_ids": [
+        "1320-122612-0005",
+        "260-123288-0018"
+      ],
+      "speaker_ids": [
+        1320,
+        260
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.023366
+    },
+    {
+      "source_ids": [
+        "1320-122612-0005",
+        "260-123288-0018"
+      ],
+      "speaker_ids": [
+        1320,
+        260
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.176,
+      "energy_active_s": 1.6,
+      "duration_s": 4.5,
+      "inference_s": 0.01381
+    },
+    {
+      "source_ids": [
+        "260-123288-0018",
+        "3575-170457-0006"
+      ],
+      "speaker_ids": [
+        260,
+        3575
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.02495
+    },
+    {
+      "source_ids": [
+        "260-123288-0018",
+        "3575-170457-0006"
+      ],
+      "speaker_ids": [
+        260,
+        3575
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.824,
+      "energy_active_s": 1.216,
+      "duration_s": 4.5,
+      "inference_s": 0.014547
+    },
+    {
+      "source_ids": [
+        "3575-170457-0006",
+        "2961-960-0003"
+      ],
+      "speaker_ids": [
+        3575,
+        2961
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.023472
+    },
+    {
+      "source_ids": [
+        "3575-170457-0006",
+        "2961-960-0003"
+      ],
+      "speaker_ids": [
+        3575,
+        2961
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.792,
+      "energy_active_s": 0.8,
+      "duration_s": 4.5,
+      "inference_s": 0.013899
+    },
+    {
+      "source_ids": [
+        "2961-960-0003",
+        "8230-279154-0008"
+      ],
+      "speaker_ids": [
+        2961,
+        8230
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.022603
+    },
+    {
+      "source_ids": [
+        "2961-960-0003",
+        "8230-279154-0008"
+      ],
+      "speaker_ids": [
+        2961,
+        8230
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.048,
+      "energy_active_s": 0.8,
+      "duration_s": 4.5,
+      "inference_s": 0.013401
+    },
+    {
+      "source_ids": [
+        "8230-279154-0008",
+        "1995-1826-0000"
+      ],
+      "speaker_ids": [
+        8230,
+        1995
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.023119
+    },
+    {
+      "source_ids": [
+        "8230-279154-0008",
+        "1995-1826-0000"
+      ],
+      "speaker_ids": [
+        8230,
+        1995
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.176,
+      "energy_active_s": 1.088,
+      "duration_s": 4.5,
+      "inference_s": 0.014098
+    },
+    {
+      "source_ids": [
+        "1995-1826-0000",
+        "5142-36377-0005"
+      ],
+      "speaker_ids": [
+        1995,
+        5142
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.021768
+    },
+    {
+      "source_ids": [
+        "1995-1826-0000",
+        "5142-36377-0005"
+      ],
+      "speaker_ids": [
+        1995,
+        5142
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 2.272,
+      "energy_active_s": 1.696,
+      "duration_s": 4.5,
+      "inference_s": 0.013793
+    },
+    {
+      "source_ids": [
+        "5142-36377-0005",
+        "8455-210777-0028"
+      ],
+      "speaker_ids": [
+        5142,
+        8455
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.022299
+    },
+    {
+      "source_ids": [
+        "5142-36377-0005",
+        "8455-210777-0028"
+      ],
+      "speaker_ids": [
+        5142,
+        8455
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.984,
+      "energy_active_s": 1.504,
+      "duration_s": 4.5,
+      "inference_s": 0.014978
+    },
+    {
+      "source_ids": [
+        "8455-210777-0028",
+        "2830-3979-0005"
+      ],
+      "speaker_ids": [
+        8455,
+        2830
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 6.605,
+      "inference_s": 0.020462
+    },
+    {
+      "source_ids": [
+        "8455-210777-0028",
+        "2830-3979-0005"
+      ],
+      "speaker_ids": [
+        8455,
+        2830
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.344,
+      "energy_active_s": 1.088,
+      "duration_s": 4.0,
+      "inference_s": 0.01271
+    },
+    {
+      "source_ids": [
+        "2830-3979-0005",
+        "4077-13754-0009"
+      ],
+      "speaker_ids": [
+        2830,
+        4077
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 6.605,
+      "inference_s": 0.020127
+    },
+    {
+      "source_ids": [
+        "2830-3979-0005",
+        "4077-13754-0009"
+      ],
+      "speaker_ids": [
+        2830,
+        4077
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 0.736,
+      "energy_active_s": 0.384,
+      "duration_s": 4.5,
+      "inference_s": 0.014018
+    },
+    {
+      "source_ids": [
+        "4077-13754-0009",
+        "908-31957-0023"
+      ],
+      "speaker_ids": [
+        4077,
+        908
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.025147
+    },
+    {
+      "source_ids": [
+        "4077-13754-0009",
+        "908-31957-0023"
+      ],
+      "speaker_ids": [
+        4077,
+        908
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.408,
+      "energy_active_s": 0.928,
+      "duration_s": 4.5,
+      "inference_s": 0.014149
+    },
+    {
+      "source_ids": [
+        "908-31957-0023",
+        "4507-16021-0031"
+      ],
+      "speaker_ids": [
+        908,
+        4507
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.023258
+    },
+    {
+      "source_ids": [
+        "908-31957-0023",
+        "4507-16021-0031"
+      ],
+      "speaker_ids": [
+        908,
+        4507
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.312,
+      "energy_active_s": 0.64,
+      "duration_s": 4.5,
+      "inference_s": 0.013347
+    },
+    {
+      "source_ids": [
+        "4507-16021-0031",
+        "5105-28240-0001"
+      ],
+      "speaker_ids": [
+        4507,
+        5105
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.022431
+    },
+    {
+      "source_ids": [
+        "4507-16021-0031",
+        "5105-28240-0001"
+      ],
+      "speaker_ids": [
+        4507,
+        5105
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.92,
+      "energy_active_s": 1.12,
+      "duration_s": 4.5,
+      "inference_s": 0.013719
+    },
+    {
+      "source_ids": [
+        "5105-28240-0001",
+        "1089-134686-0017"
+      ],
+      "speaker_ids": [
+        5105,
+        1089
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.022513
+    },
+    {
+      "source_ids": [
+        "5105-28240-0001",
+        "1089-134686-0017"
+      ],
+      "speaker_ids": [
+        5105,
+        1089
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.28,
+      "energy_active_s": 0.768,
+      "duration_s": 4.5,
+      "inference_s": 0.013536
+    },
+    {
+      "source_ids": [
+        "1089-134686-0017",
+        "6829-68769-0017"
+      ],
+      "speaker_ids": [
+        1089,
+        6829
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.5,
+      "inference_s": 0.022157
+    },
+    {
+      "source_ids": [
+        "1089-134686-0017",
+        "6829-68769-0017"
+      ],
+      "speaker_ids": [
+        1089,
+        6829
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.824,
+      "energy_active_s": 1.152,
+      "duration_s": 4.5,
+      "inference_s": 0.013605
+    },
+    {
+      "source_ids": [
+        "6829-68769-0017",
+        "1580-141083-0051"
+      ],
+      "speaker_ids": [
+        6829,
+        1580
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 6.48,
+      "inference_s": 0.019037
+    },
+    {
+      "source_ids": [
+        "6829-68769-0017",
+        "1580-141083-0051"
+      ],
+      "speaker_ids": [
+        6829,
+        1580
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.472,
+      "energy_active_s": 0.896,
+      "duration_s": 4.0,
+      "inference_s": 0.012582
+    },
+    {
+      "source_ids": [
+        "1580-141083-0051",
+        "4992-41797-0008"
+      ],
+      "speaker_ids": [
+        1580,
+        4992
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 6.48,
+      "inference_s": 0.019271
+    },
+    {
+      "source_ids": [
+        "1580-141083-0051",
+        "4992-41797-0008"
+      ],
+      "speaker_ids": [
+        1580,
+        4992
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 0.736,
+      "energy_active_s": 0.32,
+      "duration_s": 4.5,
+      "inference_s": 0.013395
+    },
+    {
+      "source_ids": [
+        "4992-41797-0008",
+        "61-70970-0008"
+      ],
+      "speaker_ids": [
+        4992,
+        61
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 6.65,
+      "inference_s": 0.020581
+    },
+    {
+      "source_ids": [
+        "4992-41797-0008",
+        "61-70970-0008"
+      ],
+      "speaker_ids": [
+        4992,
+        61
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.632,
+      "energy_active_s": 0.96,
+      "duration_s": 4.0,
+      "inference_s": 0.013754
+    },
+    {
+      "source_ids": [
+        "61-70970-0008",
+        "237-134500-0030"
+      ],
+      "speaker_ids": [
+        61,
+        237
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 6.43,
+      "inference_s": 0.022205
+    },
+    {
+      "source_ids": [
+        "61-70970-0008",
+        "237-134500-0030"
+      ],
+      "speaker_ids": [
+        61,
+        237
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.248,
+      "energy_active_s": 0.864,
+      "duration_s": 4.28,
+      "inference_s": 0.013726
+    },
+    {
+      "source_ids": [
+        "237-134500-0030",
+        "6930-75918-0000"
+      ],
+      "speaker_ids": [
+        237,
+        6930
+      ],
+      "reference": false,
+      "neural": false,
+      "energy": false,
+      "neural_active_s": 0.0,
+      "energy_active_s": 0.0,
+      "duration_s": 7.28,
+      "inference_s": 0.022465
+    },
+    {
+      "source_ids": [
+        "237-134500-0030",
+        "6930-75918-0000"
+      ],
+      "speaker_ids": [
+        237,
+        6930
+      ],
+      "reference": true,
+      "neural": true,
+      "energy": true,
+      "neural_active_s": 1.184,
+      "energy_active_s": 0.704,
+      "duration_s": 4.5,
+      "inference_s": 0.013848
+    }
+  ]
+}
